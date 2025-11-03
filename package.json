@@ -1,0 +1,14 @@
+{
+  "name": "pgats-automacao-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trabalho final de Automação de Testes na camada Web com Cypress",
+  "scripts": {
+    "test": "cypress run",
+    "cy:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^15.5.0",
+    "mochawesome": "^7.1.3"
+  }
+}
